@@ -8,7 +8,7 @@
 | Getting Started | https://it.lbl.gov/resource/hpc/for-users/getting-started/ | missing |
 | Project Accounts | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/accounts/projects-accounts/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mylrc/ |
 | User Accounts | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/accounts/user-accounts/ |https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mylrc/ |
-| Multi-Factor Authentication | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/connecting/multi-factor-authentication/ | missing |
+| Multi-Factor Authentication | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/connecting/multi-factor-authentication/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mfa/ |
 | Data Movement and Storage |https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/ | https://lbnl-science-it.github.io/scienceit-docs/data/datatransfer_node/ and https://lbnl-science-it.github.io/scienceit-docs/data/globus/ |
 | Globus for Lawrencium | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/globus/ | https://lbnl-science-it.github.io/scienceit-docs/data/globus_instructions/ (partial) |
 | OpenOnDemand: Introduction | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/introduction/ | missing |
