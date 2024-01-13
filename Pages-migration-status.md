@@ -5,7 +5,7 @@
 | Current Status      |https://it.lbl.gov/resource/hpc/current-status/ | missing (decide how to organize this with other pages and the Lawerencium Cluster info page) |
 | Frequently Asked Question | https://it.lbl.gov/resource/hpc/for-users/frequently-asked-questions/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/faqs/ |
 | Getting Help | https://it.lbl.gov/resource/hpc/for-users/getting-help/ | https://lbnl-science-it.github.io/scienceit-docs/help/ |
-| Getting Started | https://it.lbl.gov/resource/hpc/for-users/getting-started/ | missing |
+| Getting Started | https://it.lbl.gov/resource/hpc/for-users/getting-started/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/getting-started/ |
 | Project Accounts | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/accounts/projects-accounts/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mylrc/ |
 | User Accounts | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/accounts/user-accounts/ |https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mylrc/ |
 | Multi-Factor Authentication | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/connecting/multi-factor-authentication/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mfa/ |
