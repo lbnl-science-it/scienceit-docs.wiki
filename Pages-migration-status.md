@@ -11,8 +11,8 @@
 | Multi-Factor Authentication | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/connecting/multi-factor-authentication/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/accounts/mfa/ |
 | Data Movement and Storage |https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/ | https://lbnl-science-it.github.io/scienceit-docs/data/datatransfer_node/ and https://lbnl-science-it.github.io/scienceit-docs/data/globus/ |
 | Globus for Lawrencium | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/globus/ | https://lbnl-science-it.github.io/scienceit-docs/data/globus_instructions/ (partial) |
-| OpenOnDemand: Introduction | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/introduction/ | missing |
-| OpenOnDemand: Jupyter Server | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/jupyter-server/ | missing |
+| OpenOnDemand: Introduction | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/introduction/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/openondemand/overview/ |
+| OpenOnDemand: Jupyter Server | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/jupyter-server/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/openondemand/jupyter-server/ (incomplete) |
 | Running Jobs: My Slurm Association and Slurm Overview | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/my-slurm-association/ and https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/slurm-overview/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/running/slurm_overview/ |
 | Running Jobs: Job Submission Script Examples | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/job-submission-examples/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/running/script_examples/ |
 | Running Jobs: Monitoring Jobs | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/8470-2/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/running/monitor_jobs/ | 
