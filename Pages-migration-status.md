@@ -25,4 +25,4 @@
 | Lawrencium Cluster | https://it.lbl.gov/resource/hpc/lawrencium/ | https://lbnl-science-it.github.io/scienceit-docs/hpc/ (incomplete; decide where to put this information) |
 | Software Module Farm Service Overview | https://it.lbl.gov/resource/hpc/service-overview/ | missing (possibly integrate with Software: Software Module Farm (SMF) page?) |
 | Supported Research Clusters | https://it.lbl.gov/resource/hpc/supported-research-clusters/ | missing |
-| Systems | https://it.lbl.gov/resource/hpc/computational-systems/ | missing |
+| Systems | https://it.lbl.gov/resource/hpc/computational-systems/ | Individual pages can be found on HPC > Systems menu: https://lbnl-science-it.github.io/scienceit-docs/hpc/systems/lawrencium/ https://lbnl-science-it.github.io/scienceit-docs/hpc/systems/einsteinium/ https://lbnl-science-it.github.io/scienceit-docs/hpc/systems/californium/  https://lbnl-science-it.github.io/scienceit-docs/hpc/systems/curium/ |
