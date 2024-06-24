@@ -10,7 +10,7 @@
 | User Accounts | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/accounts/user-accounts/ | https://scienceit-docs.lbl.gov/hpc/accounts/user-accounts/ |
 | Multi-Factor Authentication | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/connecting/multi-factor-authentication/ | https://scienceit-docs.lbl.gov/hpc/accounts/mfa/ |
 | Data Movement and Storage |https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/ | https://scienceit-docs.lbl.gov/hpc/data-transfer-node/ and https://scienceit-docs.lbl.gov/data/globus/ |
-| Globus for Lawrencium | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/globus/ | https://scienceit-docs.lbl.gov/hpc/globus-instructions/ (partial) |
+| Globus for Lawrencium | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/data-movement-and-storage/globus/ | https://scienceit-docs.lbl.gov/data/globus-instructions/ (needs updating) |
 | OpenOnDemand: Introduction | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/introduction/ | https://scienceit-docs.lbl.gov/hpc/openondemand/overview/ |
 | OpenOnDemand: Jupyter Server | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/open-ondemand/jupyter-server/ | https://scienceit-docs.lbl.gov/hpc/openondemand/jupyter-server/ and https://scienceit-docs.lbl.gov/hpc/openondemand/packages-kernels/|
 | Running Jobs: My Slurm Association and Slurm Overview | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/my-slurm-association/ and https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/slurm-overview/ | https://scienceit-docs.lbl.gov/hpc/running/slurm-overview/ |
@@ -18,7 +18,7 @@
 | Running Jobs: Monitoring Jobs | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/8470-2/ | https://scienceit-docs.lbl.gov/hpc/running/monitor-jobs/ | 
 | Running Jobs: GNU Parallel | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/gnu-parallel/ | https://scienceit-docs.lbl.gov/hpc/running/gnu-parallel/ |
 | Running Jobs: Hadoop and Spark Helper | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/running-jobs/hadoop-and-spark-helper/ | missing | 
-| Software: Software Module Farm (SMF) | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/software-module-farm/software-module-farm/ | https://scienceit-docs.lbl.gov/hpc/software/software-module-farm/ (currently a hanging page -- should probably create a new category: Software and add details about various common software) |
+| Software: Software Module Farm (SMF) | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/software-module-farm/software-module-farm/ | https://scienceit-docs.lbl.gov/hpc/software/software-module-farm/ |
 | Software: Software Module Management | https://it.lbl.gov/resource/hpc/for-users/hpc-documentation/software-module-farm/environment-modules/ | https://scienceit-docs.lbl.gov/hpc/software/module-management/ | 
 | HPC Training and Tutorials | https://it.lbl.gov/resource/hpc/for-users/training-and-tutorials/ | A link to this page is put on https://scienceit-docs.lbl.gov/help but past and upcoming trainings can stay on the wordpress site?  |
 | Live Status | Link to http://metacluster.lbl.gov/warewulf | https://scienceit-docs.lbl.gov/hpc/status/ | 
